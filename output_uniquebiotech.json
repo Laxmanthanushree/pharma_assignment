@@ -1,0 +1,94 @@
+{
+  "identity": {
+    "company_name": "Unique Biotech logo",
+    "website_url": "https://www.uniquebiotech.com",
+    "tagline": "Unique Biotech a largest supplier of Probiotic Manufacturers and suppliers. We develop and manufacture clinically proven probiotics. Contact Us Today!"
+  },
+  "business_summary": {
+    "what_they_do": "Unique Biotech specializes in developing probiotic products of the best quality backed by scientific research to enhance health and wellness the natural way. As one of the largest manufacturers of probiotics globally, we provide end to end solutions from isolation of probiotic strains to finished formulations in various dosage forms. Our ideation, dedicated research and expertise in probiotics have brought us to where we are today with a diversified portfolio of well-characterized probiotic stra",
+    "primary_offerings": [],
+    "target_segments": "Not found"
+  },
+  "evidence": {
+    "social_links": {
+      "facebook": "https://www.facebook.com/uniquebiotech",
+      "twitter": "#https://twitter.com/Unique_Biotech?t=IiBO9oRfLy9iIbUBR_ZS-g&s=09"
+    },
+    "key_pages_detected": [
+      {
+        "type": "About",
+        "url": "https://www.uniquebiotech.com/about"
+      },
+      {
+        "type": "About",
+        "url": "https://www.uniquebiotech.com/about-us"
+      },
+      {
+        "type": "Products/Services",
+        "url": "https://www.uniquebiotech.com/products"
+      },
+      {
+        "type": "Products/Services",
+        "url": "https://www.uniquebiotech.com/services"
+      },
+      {
+        "type": "Contact",
+        "url": "https://www.uniquebiotech.com/contact-us"
+      },
+      {
+        "type": "Careers",
+        "url": "https://www.uniquebiotech.com/careers"
+      }
+    ],
+    "signals_found": []
+  },
+  "contact_location": {
+    "emails": [
+      "contactus@uniquebiotech.comDrop"
+    ],
+    "phones": [
+      "Not found"
+    ],
+    "address": "Not found",
+    "contact_page_url": "https://www.uniquebiotech.com/contact-us"
+  },
+  "team_hiring": {
+    "careers_page_url": "https://www.uniquebiotech.com/careers",
+    "roles_mentioned": [
+      "Google Tag Manager",
+      "Google Tag Manager (noscript)",
+      "End Google Tag Manager",
+      "End Google Tag Manager (noscript)",
+      "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n})(window,document,'script','dataLayer','GTM-PFCP3MT');gtag('config', 'AW-450769595');"
+    ]
+  },
+  "metadata": {
+    "scraped_at": "2025-12-24T01:38:55.002613",
+    "pages_visited": [
+      "https://www.uniquebiotech.com",
+      "https://www.uniquebiotech.com/",
+      "https://www.uniquebiotech.com/about",
+      "https://www.uniquebiotech.com/about-us",
+      "https://www.uniquebiotech.com/products",
+      "https://www.uniquebiotech.com/services",
+      "https://www.uniquebiotech.com/contact-us",
+      "https://www.uniquebiotech.com/careers"
+    ],
+    "total_pages": 8,
+    "errors": [
+      "Error fetching https://www.uniquebiotech.com/company: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/company",
+      "Error fetching https://www.uniquebiotech.com/who-we-are: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/who-we-are",
+      "Error fetching https://www.uniquebiotech.com/solutions: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/solutions",
+      "Error fetching https://www.uniquebiotech.com/offerings: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/offerings",
+      "Error fetching https://www.uniquebiotech.com/contact: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/contact",
+      "Error fetching https://www.uniquebiotech.com/get-in-touch: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/get-in-touch",
+      "Error fetching https://www.uniquebiotech.com/jobs: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/jobs",
+      "Error fetching https://www.uniquebiotech.com/join-us: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/join-us",
+      "Error fetching https://www.uniquebiotech.com/industries: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/industries",
+      "Error fetching https://www.uniquebiotech.com/pricing: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/pricing",
+      "Error fetching https://www.uniquebiotech.com/clients: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/clients",
+      "Error fetching https://www.uniquebiotech.com/case-studies: 404 Client Error: Not Found for url: https://www.uniquebiotech.com/case-studies"
+    ],
+    "scrape_duration_seconds": 18
+  }
+}

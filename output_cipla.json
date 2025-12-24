@@ -1,0 +1,107 @@
+{
+  "identity": {
+    "company_name": "Not found",
+    "website_url": "https://www.cipla.com",
+    "tagline": "Not found"
+  },
+  "business_summary": {
+    "what_they_do": "Not found",
+    "primary_offerings": [],
+    "target_segments": "Not found"
+  },
+  "evidence": {
+    "social_links": "Not found",
+    "key_pages_detected": [
+      {
+        "type": "About",
+        "url": "https://www.cipla.com/about"
+      },
+      {
+        "type": "About",
+        "url": "https://www.cipla.com/about-us"
+      },
+      {
+        "type": "About",
+        "url": "https://www.cipla.com/company"
+      },
+      {
+        "type": "About",
+        "url": "https://www.cipla.com/who-we-are"
+      },
+      {
+        "type": "Products/Services",
+        "url": "https://www.cipla.com/products"
+      },
+      {
+        "type": "Products/Services",
+        "url": "https://www.cipla.com/services"
+      },
+      {
+        "type": "Products/Services",
+        "url": "https://www.cipla.com/solutions"
+      },
+      {
+        "type": "Products/Services",
+        "url": "https://www.cipla.com/offerings"
+      },
+      {
+        "type": "Contact",
+        "url": "https://www.cipla.com/contact"
+      },
+      {
+        "type": "Contact",
+        "url": "https://www.cipla.com/contact-us"
+      },
+      {
+        "type": "Contact",
+        "url": "https://www.cipla.com/get-in-touch"
+      },
+      {
+        "type": "Careers",
+        "url": "https://www.cipla.com/careers"
+      },
+      {
+        "type": "Careers",
+        "url": "https://www.cipla.com/jobs"
+      }
+    ],
+    "signals_found": []
+  },
+  "contact_location": {
+    "emails": [
+      "Not found"
+    ],
+    "phones": [
+      "Not found"
+    ],
+    "address": "Not found",
+    "contact_page_url": "https://www.cipla.com/contact-us"
+  },
+  "team_hiring": {
+    "careers_page_url": "https://www.cipla.com/jobs",
+    "roles_mentioned": "Not found"
+  },
+  "metadata": {
+    "scraped_at": "2025-12-24T01:38:44.730970",
+    "pages_visited": [
+      "https://www.cipla.com",
+      "https://www.cipla.com/",
+      "https://www.cipla.com/about",
+      "https://www.cipla.com/about-us",
+      "https://www.cipla.com/company",
+      "https://www.cipla.com/who-we-are",
+      "https://www.cipla.com/products",
+      "https://www.cipla.com/services",
+      "https://www.cipla.com/solutions",
+      "https://www.cipla.com/offerings",
+      "https://www.cipla.com/contact",
+      "https://www.cipla.com/contact-us",
+      "https://www.cipla.com/get-in-touch",
+      "https://www.cipla.com/careers",
+      "https://www.cipla.com/jobs"
+    ],
+    "total_pages": 15,
+    "errors": "None",
+    "scrape_duration_seconds": 10
+  }
+}
